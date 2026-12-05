@@ -1,0 +1,8 @@
+{
+  // Arahkan ekstensi Dart/Flutter ke SDK yang terpasang di D:\Ai.
+  // Dengan ini VS Code (F5 / Run) dan terminal terintegrasi
+  // bisa menemukan flutter tanpa mengubah PATH Windows.
+  "dart.flutterSdkPath": "D:\\Ai\\flutter",
+  "dart.sdkPath": "D:\\Ai\\flutter\\bin\\cache\\dart-sdk",
+  "dart.checkForSdkUpdates": false
+}
