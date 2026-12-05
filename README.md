@@ -73,3 +73,4 @@ lib/
 ```
 
 Alur data wajib: **UI → Provider → Repository → DatabaseHelper**. UI tidak memanggil SQLite langsung.
+Aplikasi kasir untuk warung mie ayam, dibuat dengan Flutter.
